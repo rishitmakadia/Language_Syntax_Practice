@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login/Sign Up Modal</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+<body>
+    <!-- Main page content -->
+    <div class="main-content">
+        <h1>Welcome to the Main Page</h1>
+        <p>Here is the content of the main page.</p>
+        <button onclick="showLoginForm()">Login</button>
+        <button onclick="showSignUpForm()">Sign Up</button>
+    </div>
+
+    <!-- The Modal -->
+    <div id="modalOverlay" class="modal-overlay" style="display:none">
+        <div class="modal-content">
+            <!-- This will be replaced by the login or signup form dynamically -->
+            <div id="LoginForm" style="display:none">
+                <h2>Login</h2>
+                <form action="#">
+                    <input type="text" name="name" required placeholder="Name">
+                    <input type="password" name="password" required placeholder="Password">
+                    <button type="submit" class="btn">Login</button>
+                </form>
+                <p>Don't have an account? <a href="#" onclick="showSignUpForm()">Sign Up</a></p>
+            </div>
+
+            <div id="SignupForm" style="display:none">
+                <h2>Sign Up</h2>
+                <form action="#">
+                    <input type="text" name="name" required placeholder="Name">
+                    <input type="email" name="email" required placeholder="Email">
+                    <input type="password" name="password" required placeholder="Password">
+                    <button type="submit" class="btn">Sign Up</button>
+                </form>
+                <p>Already have an account? <a href="#" onclick="showLoginForm()">Login</a></p>
+            </div>
+
+            <span class="close" onclick="hideModal()">&times;</span> <!-- Close button -->
+        </div>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+</html>
