@@ -80,16 +80,19 @@ int main()
         cout << "Default statement" << endl;
         break;
     }
+
     for (int i = 0; i < 3; i++)
     {
         cout << " " << i;
     }
+
     int i = 3;
     while (i < 6)
     {
         cout << " " << i;
         i++;
     }
+
     do
     {
         cout << " " << i;
@@ -117,7 +120,7 @@ int main()
     string line;
     ifstream inFile("example.txt");
     if (inFile.is_open())
-    {f
+    {
         cout << "Contents of File \n"<< endl;
         while (getline(inFile, line))
             cout <<line<<endl;

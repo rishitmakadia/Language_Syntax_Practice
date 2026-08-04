@@ -1,0 +1,19 @@
+Insertion
+60 50 40 10 20 15 
+
+Top = 60
+
+Delete Root
+50 20 40 10 15 
+
+Push 100
+100 20 50 10 15 40 
+
+Pop
+50 20 40 10 15 
+
+Build Heap
+20 10 15 5 1 3 4 
+
+Heap Sort
+1 3 4 5 10 15 20 

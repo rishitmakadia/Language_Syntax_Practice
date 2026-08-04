@@ -142,7 +142,7 @@ void explainSet(){ // Sorted and Unique
     auto it1 = st.find(5);  // returns 1(index)
     auto it2 = st.find(7);  // if it doesnt exist in set then points to end 
     st.erase(5);
-    // st.erase(it1, it3);
+    st.erase(it1, it2);
     cout << st.count(10)<<endl;  // Bcz of unique always 1 for exist and 0 for doesn't exist
 }
 

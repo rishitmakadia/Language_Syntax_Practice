@@ -12,4 +12,3 @@ public class Ch1 {
         System.out.println("Average is "+ (float)(a+b+c)/3);
     }
 }
-
